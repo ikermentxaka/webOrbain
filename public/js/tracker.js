@@ -68,6 +68,6 @@
     deliver();
   }
   document.addEventListener('orbain:consent', init);
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
-  else init();
+  // Recording only needs cookies and location; do not wait for slow page assets.
+  init();
 })();
